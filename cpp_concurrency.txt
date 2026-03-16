@@ -1,0 +1,2 @@
+C++ concurrency uses threads, mutexes, condition variables, futures, and lock management.
+Building high performance applications often requires careful synchronization and profiling.

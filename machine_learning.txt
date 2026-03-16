@@ -1,0 +1,2 @@
+Machine learning systems require data preprocessing, feature engineering, model training, and evaluation.
+Production pipelines also need monitoring, reproducibility, and strong debugging workflows.

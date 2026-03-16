@@ -1,0 +1,2 @@
+Distributed systems focus on replication, fault tolerance, load balancing, and service coordination.
+Modern backends often use leader election, sharding, and health checks to keep data available.
